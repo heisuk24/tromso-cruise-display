@@ -1,18 +1,8 @@
 {
-  "updated": "2026-11-28 21:30:07",
+  "updated": "2026-11-28 22:00:08",
   "ships": [
     {
       "status": "last",
-      "name": "Midnatsol Lefo (Cruise)",
-      "quay": "Kai 8",
-      "arrival": "2026-11-27 10:00",
-      "departure": "2026-11-27 18:00",
-      "from_port": "Stokmarknes",
-      "to_port": "Honningsvåg",
-      "passengers": 0
-    },
-    {
-      "status": "in_port",
       "name": "Spitsbergen Lfek",
       "quay": "Kai 8",
       "arrival": "2026-11-27 08:00",
@@ -40,6 +30,16 @@
       "from_port": "Stokmarknes",
       "to_port": "Honningsvåg",
       "passengers": 500
+    },
+    {
+      "status": "next",
+      "name": "Spitsbergen Lfek",
+      "quay": "Kai 8",
+      "arrival": "2026-12-05 08:00",
+      "departure": "2026-12-05 22:00",
+      "from_port": "Other – Norway",
+      "to_port": "Other – Norway",
+      "passengers": 0
     }
   ]
 }
