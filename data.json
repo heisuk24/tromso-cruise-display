@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-10 17:30:06",
+  "updated": "2026-12-10 18:00:07",
   "ships": [
     {
       "status": "last",
-      "name": "Spitsbergen Lfek",
-      "quay": "Kai 8",
-      "arrival": "2026-12-05 07:21",
-      "departure": "2026-12-05 21:26",
-      "from_port": "Other – Norway",
-      "to_port": "Other – Norway",
-      "passengers": 0
-    },
-    {
-      "status": "in_port",
       "name": "Trollfjord",
       "quay": "Kai 8",
       "arrival": "2026-12-10 10:00",
       "departure": "2026-12-10 18:00",
       "from_port": "Stokmarknes",
       "to_port": "Honningsvåg",
+      "passengers": 0
+    },
+    {
+      "status": "in_port",
+      "name": "BARD",
+      "quay": "Kai 2",
+      "arrival": "2026-12-01 00:00",
+      "departure": "2026-12-31 23:59",
+      "from_port": "nan",
+      "to_port": "nan",
       "passengers": 0
     },
     {
