@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 07:00:08",
+  "updated": "2026-12-19 07:30:08",
   "ships": [
     {
       "status": "last",
@@ -13,16 +13,6 @@
     },
     {
       "status": "in_port",
-      "name": "BARD",
-      "quay": "Kai 2",
-      "arrival": "2026-12-01 00:00",
-      "departure": "2026-12-31 23:59",
-      "from_port": "nan",
-      "to_port": "nan",
-      "passengers": 0
-    },
-    {
-      "status": "next",
       "name": "Spitsbergen Lfek",
       "quay": "Kai 8",
       "arrival": "2026-12-19 07:30",
@@ -37,6 +27,16 @@
       "quay": "Kai 8",
       "arrival": "2026-12-24 10:00",
       "departure": "2026-12-24 18:00",
+      "from_port": "Stokmarknes",
+      "to_port": "Honningsvåg",
+      "passengers": 0
+    },
+    {
+      "status": "next",
+      "name": "Midnatsol Lefo (Cruise)",
+      "quay": "Kai 8",
+      "arrival": "2026-12-25 10:00",
+      "departure": "2026-12-25 18:00",
       "from_port": "Stokmarknes",
       "to_port": "Honningsvåg",
       "passengers": 0
