@@ -1,18 +1,8 @@
 {
-  "updated": "2027-01-02 21:00:09",
+  "updated": "2027-01-02 21:30:08",
   "ships": [
     {
       "status": "last",
-      "name": "BARD",
-      "quay": "Kai 2",
-      "arrival": "2026-12-01 00:00",
-      "departure": "2026-12-31 23:59",
-      "from_port": "nan",
-      "to_port": "nan",
-      "passengers": 0
-    },
-    {
-      "status": "in_port",
       "name": "Spitsbergen Lfek",
       "quay": "Kai 8",
       "arrival": "2027-01-02 07:30",
@@ -40,6 +30,16 @@
       "from_port": "Other – Norway",
       "to_port": "Other – Norway",
       "passengers": 0
+    },
+    {
+      "status": "next",
+      "name": "Finnmarken",
+      "quay": "Kai 8",
+      "arrival": "2027-01-14 10:00",
+      "departure": "2027-01-14 18:00",
+      "from_port": "Stokmarknes",
+      "to_port": "Honningsvåg",
+      "passengers": 500
     }
   ]
 }
