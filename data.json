@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 07:00:11",
+  "updated": "2027-01-02 07:30:09",
   "ships": [
     {
       "status": "last",
@@ -12,7 +12,7 @@
       "passengers": 0
     },
     {
-      "status": "next",
+      "status": "in_port",
       "name": "Spitsbergen Lfek",
       "quay": "Kai 8",
       "arrival": "2027-01-02 07:30",
